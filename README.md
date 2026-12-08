@@ -2,6 +2,14 @@
 
 A free rehearsal kit for a UK Civil Service behaviour interview. Start with a real vacancy and one example from your own experience. Nothing needs an account. The questions here are original practice prompts, not leaked, official, or previously asked questions.
 
+## How I prepared
+
+Alongside this rehearsal kit, I used [Civil Service Behaviours](https://civilservicebehaviours.co.uk/) to structure my preparation and secure my rank:
+
+* **700+ practice questions:** Used the extensive question banks to drill different angles across behaviours rather than relying on a single rehearsed script.
+* **Structured planner:** Mapped out daily practice sessions ahead of the interview to keep preparation focused across all target behaviours.
+* **Actionable feedback:** Reviewed feedback on my draft responses to spot gaps, sharpen evidence, and iterate until every example hit the required grade criteria.
+
 ## A 20-minute rehearsal
 
 | Minutes | Do this | Leave with |
