@@ -38,5 +38,3 @@ Do not memorise that story. Substitute a decision from your own work, study, vol
 1. [Cabinet Office: Success Profiles](https://www.gov.uk/government/publications/success-profiles) explains the elements that a particular selection process can assess. Not every role uses every element.
 2. [Civil Service behaviours, grouped by grade](https://www.gov.uk/government/publications/success-profiles/success-profiles-civil-service-behaviours) helps check the level expected. Read the advertised role, not just a generic grade description.
 3. [National Careers Service: the STAR method](https://nationalcareers.service.gov.uk/careers-advice/interview-advice/the-star-method) is a starting point for structuring an example without scripting every word.
-
-**Who maintains this:** This kit is published by the team behind [PanelMark](https://civilservicebehaviours.co.uk/), an independent commercial practice tool for people who want to rehearse with feedback. The kit stands on its own; no purchase is required. Neither this kit nor PanelMark is affiliated with the UK Government. Practice feedback is not an official assessment or prediction of a panel's decision.
